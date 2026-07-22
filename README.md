@@ -5,6 +5,25 @@
   Transformo datos en decisiones. Apasionado por encontrar historias dentro de los números.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/TU_USUARIO/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:tu_correo@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<br>
+
+### 👋 Sobre mí
+
+- 🔎 Actualmente enfocado en convertirme en **Data / BI Analyst**.
+- 🛠️ Trabajo con **Python, SQL y Power BI** para limpiar, analizar y visualizar datos.
+- 📊 Me interesa transformar datos crudos en dashboards y reportes que ayuden a tomar decisiones.
+- 🌱 Aprendiendo constantemente sobre modelado de datos, ETL y storytelling con datos.
+- 💬 Abierto a colaborar en proyectos de análisis de datos y BI.
+
 <br>
 
 ### 🧰 Stack principal
